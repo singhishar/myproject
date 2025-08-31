@@ -1,0 +1,9 @@
+streamlit
+sounddevice
+scipy
+vosk
+python-dotenv
+mysql-connector-python
+pandas
+plotly
+groq
